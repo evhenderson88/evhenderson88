@@ -4,7 +4,7 @@
 
 <img src="https://github.com/evhenderson88.png" width="150" style="border-radius:50%;border:4px solid #0969da"/>
 
-# Hi there, I'm Evelyn Henderson
+#  I'm Evelyn Henderson
 
 **Evelyn Henderson**
 
